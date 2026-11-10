@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pokémon Binder Planner</title>
+  <script>
+    // Theme before first paint: saved choice, else the system preference.
+    document.documentElement.dataset.theme = localStorage.getItem('binder-theme')
+      || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+  <script src="data.js"></script>
+  <script src="scans.js"></script>
+  <script src="prices.js" onerror="/* no prices yet: run the update-card-prices skill */"></script>
+  <script src="app.js"></script>
+  <script src="book.js"></script>
+</body>
+</html>
