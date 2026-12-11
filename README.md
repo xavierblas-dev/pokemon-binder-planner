@@ -1,5 +1,5 @@
 # Pokémon Binder Planner
-
+# !!! IMPORTANT TO USE SOFTWARE ACCELERATION ON YOUR BROWSER !!! (or it will lag like crazy)
 A web app for planning trading-card binders page by page: pick which cards go in which slot, rearrange them with drag and drop, and keep several binders saved in your browser.
 
 **Live demo:** https://xavierblas-dev.github.io/pokemon-binder-planner/
