@@ -1,0 +1,574 @@
+POKÉMON BINDER — MASTER CATALOGUE Compiled 8 November 2026
+
+PURPOSE This document consolidates the Pokémon binder plan discussed in
+chat: - Type-based evolutionary-family spreads. - Main Legendary
+Pokémon. - Legendary trios and other Legendary groups. - Mythical
+Pokémon. - Separate rivalry / iconic Pokémon pages.
+
+IMPORTANT ACCURACY NOTE This is a consolidated working catalogue of the
+material discussed, not a verified card checklist. Some earlier lists
+contained mistakes, questionable Mega Evolution claims, duplicate
+families across types, and entries that do not meet the agreed selection
+rule. Those are retained where useful as a record of what was discussed,
+but are marked for verification rather than presented as confirmed
+facts.
+
+BINDER RULES 1. Each type gets one double-page spread. 2. Each spread
+has 3 columns and up to 6 family rows (18 card pockets). 3. The family
+eligibility rule requested later is: - Include three-stage evolutionary
+families. - Include two-stage families only when the final Pokémon has
+an official Mega Evolution. - Exclude one-stage Pokémon. 4. Exclude
+starter Pokémon and Legendary Pokémon from type-family spreads. 5. Avoid
+assigning the same evolutionary family to more than one type spread. 6.
+Include branching evolutions and regional forms where relevant. 7.
+Distinguish an official Mega Evolution in a game from an actual released
+Pokémon TCG card. One does not prove the other. 8. The type lists below
+reproduce the candidate families discussed. They are not yet fully
+filtered against every rule or checked against official current sources.
+
+============================================================ A. SAVED /
+PREVIOUSLY SELECTED TYPE FAMILIES
+============================================================
+
+PSYCHIC — 6/6 ROWS 1. Ralts → Kirlia → Gardevoir / Gallade, including
+Mega Gardevoir and Mega Gallade. 2. Slowpoke → Slowbro / Slowking,
+including Mega Slowbro. 3. Abra → Kadabra → Alakazam → Mega Alakazam. 4.
+Gastly → Haunter → Gengar → Mega Gengar. 5. Beldum → Metang → Metagross
+→ Mega Metagross. 6. Meditite → Medicham → Mega Medicham.
+
+FIRE — 4 SELECTED FAMILIES 1. Houndour → Houndoom → Mega Houndoom. 2.
+Numel → Camerupt → Mega Camerupt. 3. Litwick → Lampent → Chandelure. A
+Mega Chandelure was claimed in earlier chat; verify before treating as
+official. 4. Litleo → Pyroar. A Mega Pyroar was claimed in earlier chat;
+verify before treating as official.
+
+ELECTRIC — 3 SELECTED FAMILIES 1. Mareep → Flaaffy → Ampharos → Mega
+Ampharos. 2. Shinx → Luxio → Luxray. 3. Electrike → Manectric → Mega
+Manectric.
+
+WATER — 3 SELECTED FAMILIES 1. Magikarp → Gyarados → Mega Gyarados. 2.
+Carvanha → Sharpedo → Mega Sharpedo. 3. Staryu → Starmie → Mega Starmie.
+
+GRASS — 3 SELECTED FAMILIES 1. Snover → Abomasnow → Mega Abomasnow. 2.
+Budew → Roselia → Roserade. 3. Cacnea → Cacturne. Note: Cacturne does
+not have an established official Mega Evolution in the saved selection.
+
+POISON — NOT CONFIRMED A suggested six-family shortlist was: 1. Nidoran♀
+→ Nidorina → Nidoqueen. 2. Nidoran♂ → Nidorino → Nidoking. 3. Zubat →
+Golbat → Crobat. 4. Venipede → Whirlipede → Scolipede. 5. Skorupi →
+Drapion. 6. Mareanie → Toxapex. These were suggestions, not confirmed
+selections.
+
+============================================================ B. TYPE
+CANDIDATE CATALOGUE DISCUSSED
+============================================================
+
+The following lists consolidate the families mentioned in the earlier
+broad type catalogue. They intentionally retain the prior candidate
+suggestions, including entries that may fail the final three-stage /
+two-stage-with-Mega rule. Starter and Legendary exclusions were
+sometimes noted inline. Repeated families across types must be assigned
+to only one spread in the final binder.
+
+1.  NORMAL
+
+-   Pidgey → Pidgeotto → Pidgeot (Mega)
+-   Jigglypuff → Wigglytuff (two-stage; no Mega was established in the
+    earlier list)
+-   Whismur → Loudred → Exploud
+-   Slakoth → Vigoroth → Slaking
+-   Starly → Staravia → Staraptor (Mega was claimed; verify)
+-   Bidoof → Bibarel
+-   Lillipup → Herdier → Stoutland
+-   Deerling → Sawsbuck
+-   Bunnelby → Diggersby
+-   Furfrou (single-stage; excluded by the agreed rule)
+-   Yungoos → Gumshoos
+-   Skwovet → Greedent
+-   Tandemaus → Maushold
+
+2.  FIRE
+
+-   Houndour → Houndoom (Mega)
+-   Numel → Camerupt (Mega)
+-   Litwick → Lampent → Chandelure (Mega was claimed; verify)
+-   Litleo → Pyroar (Mega was claimed; verify)
+-   Larvesta → Volcarona
+-   Charcadet → Armarouge / Ceruledge
+-   Fuecoco → Crocalor → Skeledirge (starter; exclude)
+-   Fennekin → Braixen → Delphox (starter; exclude)
+-   Tepig → Pignite → Emboar (starter; exclude)
+
+3.  WATER
+
+-   Magikarp → Gyarados (Mega)
+-   Carvanha → Sharpedo (Mega)
+-   Staryu → Starmie (Mega was claimed; verify)
+-   Totodile → Croconaw → Feraligatr (starter; exclude)
+-   Piplup → Prinplup → Empoleon (starter; exclude)
+-   Froakie → Frogadier → Greninja (starter; exclude)
+-   Wailmer → Wailord
+-   Spheal → Sealeo → Walrein
+-   Tympole → Palpitoad → Seismitoad
+-   Frillish → Jellicent
+-   Clauncher → Clawitzer
+-   Skrelp → Dragalge (Mega was claimed; verify)
+-   Arrokuda → Barraskewda
+-   Finizen → Palafin
+
+4.  ELECTRIC
+
+-   Mareep → Flaaffy → Ampharos (Mega)
+-   Shinx → Luxio → Luxray
+-   Electrike → Manectric (Mega)
+-   Tynamo → Eelektrik → Eelektross (Mega was claimed; verify)
+-   Joltik → Galvantula
+-   Toxel → Toxtricity
+
+5.  GRASS
+
+-   Snover → Abomasnow (Mega)
+-   Budew → Roselia → Roserade
+-   Cacnea → Cacturne
+-   Bellsprout → Weepinbell → Victreebel (Mega was claimed; verify)
+-   Hoppip → Skiploom → Jumpluff
+-   Seedot → Nuzleaf → Shiftry
+-   Shroomish → Breloom
+-   Foongus → Amoonguss
+-   Skiddo → Gogoat
+-   Fomantis → Lurantis
+-   Capsakid → Scovillain (Mega was claimed; verify)
+
+6.  ICE
+
+-   Swinub → Piloswine → Mamoswine
+-   Snorunt → Glalie / Froslass (Mega forms were claimed; verify)
+-   Vanillite → Vanillish → Vanilluxe
+-   Cubchoo → Beartic
+-   Bergmite → Avalugg
+-   Snom → Frosmoth
+-   Frigibax → Arctibax → Baxcalibur (Mega was claimed; verify)
+
+7.  FIGHTING
+
+-   Machop → Machoke → Machamp
+-   Tyrogue → Hitmonlee / Hitmonchan / Hitmontop
+-   Makuhita → Hariyama
+-   Riolu → Lucario (Mega)
+-   Timburr → Gurdurr → Conkeldurr
+-   Mienfoo → Mienshao
+-   Pancham → Pangoro
+-   Stufful → Bewear
+-   Mankey → Primeape → Annihilape
+-   Scraggy → Scrafty (Mega was claimed; verify)
+-   Hawlucha (single-stage; exclude)
+-   Falinks (single-stage; exclude)
+
+8.  POISON
+
+-   Ekans → Arbok
+-   Nidoran♀ → Nidorina → Nidoqueen
+-   Nidoran♂ → Nidorino → Nidoking
+-   Zubat → Golbat → Crobat
+-   Oddish → Gloom → Vileplume / Bellossom
+-   Venonat → Venomoth
+-   Bellsprout → Weepinbell → Victreebel (Mega was claimed; verify)
+-   Tentacool → Tentacruel
+-   Grimer → Muk
+-   Koffing → Weezing
+-   Spinarak → Ariados
+-   Qwilfish → Overqwil (Hisuian form / evolution)
+-   Gulpin → Swalot
+-   Seviper (single-stage; exclude)
+-   Stunky → Skuntank
+-   Skorupi → Drapion
+-   Croagunk → Toxicroak
+-   Venipede → Whirlipede → Scolipede (Mega was claimed; verify)
+-   Trubbish → Garbodor
+-   Foongus → Amoonguss
+-   Skrelp → Dragalge (Mega was claimed; verify)
+-   Mareanie → Toxapex
+-   Salandit → Salazzle
+-   Poipole → Naganadel (Legendary / Ultra Beast; exclude from ordinary
+    type page under the binder’s Legendary exclusion)
+-   Toxel → Toxtricity
+-   Hisuian Sneasel → Sneasler
+-   Shroodle → Grafaiai
+-   Varoom → Revavroom
+-   Glimmet → Glimmora (Mega was claimed; verify)
+-   Paldean Wooper → Clodsire
+-   Iron Moth (Paradox Pokémon; single-stage; exclude)
+
+Regional Poison forms mentioned: - Alolan Grimer → Alolan Muk - Galarian
+Weezing - Hisuian Qwilfish → Overqwil - Paldean Wooper → Clodsire -
+Hisuian Sneasel → Sneasler
+
+9.  GROUND
+
+-   Sandshrew → Sandslash
+-   Diglett → Dugtrio
+-   Geodude → Graveler → Golem
+-   Rhyhorn → Rhydon → Rhyperior
+-   Trapinch → Vibrava → Flygon
+-   Baltoy → Claydol
+-   Gible → Gabite → Garchomp (Mega)
+-   Drilbur → Excadrill (Mega was claimed; verify)
+-   Mudbray → Mudsdale
+-   Wooper → Quagsire
+-   Paldean Wooper → Clodsire
+
+10. FLYING
+
+-   Pidgey → Pidgeotto → Pidgeot (Mega)
+-   Zubat → Golbat → Crobat
+-   Taillow → Swellow
+-   Wingull → Pelipper
+-   Starly → Staravia → Staraptor (Mega was claimed; verify)
+-   Rookidee → Corvisquire → Corviknight
+-   Noibat → Noivern
+-   Rufflet → Braviary
+-   Vullaby → Mandibuzz
+
+11. PSYCHIC
+
+-   Ralts → Kirlia → Gardevoir / Gallade (Mega forms)
+-   Slowpoke → Slowbro / Slowking (Mega Slowbro)
+-   Abra → Kadabra → Alakazam (Mega)
+-   Gastly → Haunter → Gengar (Mega)
+-   Beldum → Metang → Metagross (Mega)
+-   Meditite → Medicham (Mega)
+-   Gothita → Gothorita → Gothitelle
+-   Solosis → Duosion → Reuniclus
+-   Elgyem → Beheeyem
+-   Inkay → Malamar (Mega was claimed; verify)
+-   Hatenna → Hattrem → Hatterene
+-   Drowzee → Hypno
+-   Spoink → Grumpig
+-   Chingling → Chimecho (Mega was claimed; verify)
+
+12. BUG
+
+-   Caterpie → Metapod → Butterfree
+-   Weedle → Kakuna → Beedrill (Mega)
+-   Wurmple → Silcoon → Beautifly / Cascoon → Dustox
+-   Paras → Parasect
+-   Venipede → Whirlipede → Scolipede (Mega was claimed; verify)
+-   Sewaddle → Swadloon → Leavanny
+-   Karrablast → Escavalier
+-   Shelmet → Accelgor
+-   Grubbin → Charjabug → Vikavolt
+-   Joltik → Galvantula
+-   Larvesta → Volcarona
+-   Blipbug → Dottler → Orbeetle
+-   Nymble → Lokix
+-   Wimpod → Golisopod (Mega was claimed; verify)
+
+13. ROCK
+
+-   Geodude → Graveler → Golem
+-   Onix → Steelix (Mega)
+-   Aerodactyl (Mega; single-stage, excluded under the agreed family
+    rule)
+-   Larvitar → Pupitar → Tyranitar (Mega)
+-   Aron → Lairon → Aggron (Mega)
+-   Lileep → Cradily
+-   Anorith → Armaldo
+-   Roggenrola → Boldore → Gigalith
+-   Rolycoly → Carkol → Coalossal
+-   Dwebble → Crustle
+-   Binacle → Barbaracle (Mega was claimed; verify)
+-   Nacli → Naclstack → Garganacl
+
+14. GHOST
+
+-   Gastly → Haunter → Gengar (Mega)
+-   Duskull → Dusclops → Dusknoir
+-   Shuppet → Banette (Mega)
+-   Litwick → Lampent → Chandelure (Mega was claimed; verify)
+-   Frillish → Jellicent
+-   Honedge → Doublade → Aegislash
+-   Phantump → Trevenant
+-   Pumpkaboo → Gourgeist
+-   Mimikyu (single-stage; exclude)
+-   Golett → Golurk (Mega was claimed; verify)
+-   Dreepy → Drakloak → Dragapult
+
+15. DRAGON
+
+-   Dratini → Dragonair → Dragonite (Mega was claimed; verify)
+-   Bagon → Shelgon → Salamence (Mega)
+-   Gible → Gabite → Garchomp (Mega)
+-   Axew → Fraxure → Haxorus
+-   Deino → Zweilous → Hydreigon
+-   Goomy → Sliggoo → Goodra
+-   Jangmo-o → Hakamo-o → Kommo-o
+-   Dreepy → Drakloak → Dragapult
+-   Frigibax → Arctibax → Baxcalibur (Mega was claimed; verify)
+-   Skrelp → Dragalge (Mega was claimed; verify)
+
+16. DARK
+
+-   Houndour → Houndoom (Mega)
+-   Larvitar → Pupitar → Tyranitar (Mega)
+-   Poochyena → Mightyena
+-   Carvanha → Sharpedo (Mega)
+-   Purrloin → Liepard
+-   Sandile → Krokorok → Krookodile
+-   Scraggy → Scrafty (Mega was claimed; verify)
+-   Zorua → Zoroark
+-   Deino → Zweilous → Hydreigon
+-   Inkay → Malamar (Mega was claimed; verify)
+-   Pancham → Pangoro
+-   Nickit → Thievul
+-   Maschiff → Mabosstiff
+
+17. STEEL
+
+-   Magnemite → Magneton → Magnezone
+-   Onix → Steelix (Mega)
+-   Scyther → Scizor (Mega)
+-   Beldum → Metang → Metagross (Mega)
+-   Aron → Lairon → Aggron (Mega)
+-   Klink → Klang → Klinklang
+-   Honedge → Doublade → Aegislash
+-   Pawniard → Bisharp → Kingambit
+-   Tinkatink → Tinkatuff → Tinkaton
+-   Varoom → Revavroom
+-   Riolu → Lucario (Mega)
+
+18. FAIRY
+
+-   Ralts → Kirlia → Gardevoir / Gallade (Mega forms)
+-   Cleffa → Clefairy → Clefable (Mega was claimed; verify)
+-   Togepi → Togetic → Togekiss
+-   Azurill → Marill → Azumarill
+-   Swirlix → Slurpuff
+-   Spritzee → Aromatisse
+-   Flabébé → Floette → Florges (Mega Floette was claimed; verify)
+-   Hatenna → Hattrem → Hatterene
+-   Impidimp → Morgrem → Grimmsnarl
+-   Fidough → Dachsbun
+
+============================================================ C. MAIN
+LEGENDARY COLLECTION
+============================================================
+
+The main Legendary collection is separate from the type-family spreads.
+The following were listed as individual headline Legendaries or
+important Legendary story Pokémon.
+
+GENERATION I — KANTO - Mewtwo
+
+GENERATION II — JOHTO - Lugia - Ho-Oh
+
+GENERATION III — HOENN - Latias - Latios
+
+GENERATION IV — SINNOH - Heatran - Regigigas - Cresselia
+
+GENERATION VII — ALOLA - Type: Null - Silvally
+
+GENERATION VIII — GALAR - Zacian - Zamazenta - Eternatus - Kubfu -
+Urshifu - Calyrex
+
+GENERATION IX — PALDEA - Koraidon - Miraidon - Ogerpon - Terapagos
+
+RELATED FORMS / EVOLUTIONARY DETAILS - Type: Null → Silvally - Kubfu →
+Urshifu (Single Strike Style / Rapid Strike Style) - Calyrex + Glastrier
+= Ice Rider Calyrex - Calyrex + Spectrier = Shadow Rider Calyrex -
+Ogerpon has four masks / forms. - Terapagos has multiple forms.
+
+Note: the earlier main Legendary list was selective, not a complete
+Pokédex of every Legendary Pokémon. Many Legendary Pokémon are instead
+covered in the group sections below.
+
+============================================================ D.
+LEGENDARY TRIOS AND GROUPS
+============================================================
+
+CLASSIC TRIOS AND GROUPS
+
+1.  KANTO LEGENDARY BIRDS
+
+-   Articuno
+-   Zapdos
+-   Moltres
+-   Also consider their Galarian forms as alternate forms, not extra
+    species.
+
+2.  JOHTO LEGENDARY BEASTS
+
+-   Raikou
+-   Entei
+-   Suicune
+
+3.  HOENN LEGENDARY TITANS — ORIGINAL REGI TRIO
+
+-   Regirock
+-   Regice
+-   Registeel
+
+4.  SINNOH LAKE GUARDIANS
+
+-   Uxie
+-   Mesprit
+-   Azelf
+
+5.  SWORDS OF JUSTICE
+
+-   Cobalion
+-   Terrakion
+-   Virizion
+-   Keldeo (Mythical, but associated with the group)
+
+6.  FORCES OF NATURE
+
+-   Tornadus
+-   Thundurus
+-   Landorus
+-   Enamorus
+
+7.  ALOLA GUARDIAN DEITIES
+
+-   Tapu Koko
+-   Tapu Lele
+-   Tapu Bulu
+-   Tapu Fini
+
+8.  TREASURES OF RUIN
+
+-   Wo-Chien
+-   Chien-Pao
+-   Ting-Lu
+-   Chi-Yu
+
+9.  THE LOYAL THREE
+
+-   Okidogi
+-   Munkidori
+-   Fezandipiti
+
+MAJOR STORY TRIOS
+
+10. SUPER-ANCIENT POKÉMON
+
+-   Kyogre
+-   Groudon
+-   Rayquaza
+
+11. CREATION TRIO
+
+-   Dialga
+-   Palkia
+-   Giratina
+
+12. TAO TRIO
+
+-   Reshiram
+-   Zekrom
+-   Kyurem
+
+13. AURA TRIO
+
+-   Xerneas
+-   Yveltal
+-   Zygarde
+
+14. LIGHT TRIO
+
+-   Solgaleo
+-   Lunala
+-   Necrozma
+
+OTHER IMPORTANT GROUPS / DUOS
+
+15. GALARIAN LEGENDARY BIRDS
+
+-   Galarian Articuno
+-   Galarian Zapdos
+-   Galarian Moltres These are regional forms of the Kanto birds, not
+    three additional species.
+
+16. LEGENDARY GIANTS — EXPANDED REGI GROUP
+
+-   Regirock
+-   Regice
+-   Registeel
+-   Regieleki
+-   Regidrago
+
+17. COSMOG FAMILY
+
+-   Cosmog
+-   Cosmoem
+-   Solgaleo
+-   Lunala Solgaleo and Lunala are already included in the Light Trio;
+    avoid duplicate cards if the binder is organised without repeats.
+
+18. CALYREX RIDERS
+
+-   Calyrex
+-   Glastrier
+-   Spectrier Calyrex combines with Glastrier or Spectrier to form Ice
+    Rider or Shadow Rider Calyrex.
+
+19. PALDEA LEGENDARY DUO
+
+-   Koraidon
+-   Miraidon
+
+============================================================ E. MYTHICAL
+POKÉMON COLLECTION
+============================================================
+
+Mythical Pokémon are technically distinct from Legendary Pokémon. They
+can have a dedicated section or be grouped at the end of the Legendary
+binder.
+
+GENERATION I - Mew
+
+GENERATION II - Celebi
+
+GENERATION III - Jirachi - Deoxys
+
+GENERATION IV - Phione - Manaphy - Darkrai - Shaymin - Arceus
+
+GENERATION V - Victini - Keldeo - Meloetta - Genesect
+
+GENERATION VI - Diancie - Hoopa - Volcanion
+
+GENERATION VII - Magearna - Marshadow - Zeraora - Meltan - Melmetal
+
+GENERATION VIII - Zarude
+
+GENERATION IX - Pecharunt
+
+============================================================ F. SEPARATE
+RIVALRY / ICONIC POKÉMON PAGE
+============================================================
+
+Previously discussed as a separate page concept: - Reshiram - Reshiram
+Team Charizard - Zekrom - Zekrom Team Pikachu - Magmar - Magmortar -
+Electabuzz - Electivire - Charizard / Mega Charizard - Pikachu / Pikachu
+
+The exact layout was not finalised. Keep this separate from the type
+pages and Legendary group pages.
+
+============================================================ G. FINAL
+CLEAN-UP TASKS
+============================================================
+
+Before treating this as the final binder checklist: 1. Verify every
+claimed Mega Evolution against official current game information. 2.
+Verify whether a physical Pokémon TCG card for each desired Mega
+Evolution has actually been released. 3. Remove two-stage families that
+do not have an official Mega Evolution. 4. Remove all single-stage
+Pokémon. 5. Remove starter families and Legendary Pokémon from
+type-family pages. 6. Assign every dual-type family to exactly one type
+page. 7. Remove duplicates between the type pages and the separate
+Legendary / Mythical / rivalry sections where the binder should contain
+only one copy. 8. Keep the already selected Psychic, Fire, Electric,
+Water and Grass families as the saved selections unless the owner
+chooses to revise them. 9. Poison’s six-family shortlist was only a
+suggestion and has not been confirmed.
+
+END OF MASTER CATALOGUE
