@@ -31,8 +31,6 @@ npx serve .
 
 ## About this project
 
-I designed and built this project with AI-assisted development (Claude Code): I decided what the app should do, how it should look and behave, and reviewed and tested each feature.
-
 This is a personal fan project, not affiliated with or endorsed by Nintendo, The Pokémon Company or Game Freak. Card images and data come from the public APIs listed above.
 
 ---
